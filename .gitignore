@@ -6,3 +6,23 @@ dist/
 bun.lock
 .DS_Store
 node_modules
+
+# --- secrets excluded by backup script ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.pem
+*.p12
+*.keystore
+keystore
+id_rsa
+id_ed25519
+wallet.json
+wallets.json
+secrets.json
+serviceAccount*.json
+*.mnemonic
+.secret
+.secrets
